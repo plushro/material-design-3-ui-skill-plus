@@ -18,11 +18,11 @@ a render-and-verify process, and a "native vs hybrid vs Material" decision for d
 
 | | Original v1.1.1 | This version |
 |---|---|---|
-| Focus | Material 3 rules, Android-oriented | Material 3 + UX + color tools + verification, desktop/Qt aware |
+| Focus | Material 3 rules, Android-oriented | Material 3 + UX + color tools + verification, for web, mobile and desktop |
 | Files | SKILL.md + 13 references | SKILL.md, INDEX.md, ~28 references, 3 scripts, examples |
-| Tools | static validator | `palette.py`, `audit.py`, `render_qt.py` |
+| Tools | static validator | `palette.py` (colors for any platform), `audit.py` (code scan), `render_qt.py` (screenshots for PySide6 apps) |
 | Routing | table in SKILL.md | task bundles + INDEX.md + intent menu |
-| Examples | none | before/after screenshots, tested hybrid Qt app |
+| Examples | none | before/after screenshots and a native/hybrid example app |
 
 ## Install
 
