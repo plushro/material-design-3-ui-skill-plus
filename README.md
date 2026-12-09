@@ -16,7 +16,7 @@ a render-and-verify process, and a "native vs hybrid vs Material" decision for d
 
 ## Platform support
 
-The design and UX guidance (layout recipes, UX discovery, heuristics, UX writing, color rules, usability test kit) is platform-independent and applies to web, mobile and desktop apps. `palette.py` exports colors as CSS, JSON, Python and Compose values for any stack. Tested code and screenshot tools currently exist only for Python/PySide6 (Qt). Web CSS and other frameworks have patterns that have not been rendered or tested yet, and iOS-specific guidance is not covered. Contributions for other stacks are welcome.
+The design, UX and color guidance (layout recipes, UX discovery, heuristics, UX writing, color rules, usability test kit) is platform-independent. The maintainer has used the skill on web (HTML/CSS/React), Android (Compose) and Flutter, iOS (SwiftUI), other desktop frameworks (Electron, GTK, Windows, Mac) and Qt/PySide6. `palette.py` exports colors as CSS, JSON, Python and Compose values for any stack. `render_qt.py`, the automated screenshot tool, works only with PySide6 apps.
 
 ## Compared with the original
 
@@ -52,8 +52,8 @@ python scripts/render_qt.py app.py --class Window    # light/dark screenshots (P
 
 ## Status and limits (honest)
 
-- Tried mainly on one PySide6 app. Settings, list-detail, form and dashboard recipes are wireframes, not rendered.
-- Tested code and tools exist only for Qt/PySide6; web CSS recipes were not rendered in a browser.
+- Used on web, mobile and desktop projects by the maintainer. The most systematic testing (screenshots, stress tests, example code) was done on a PySide6 app, so the example code and screenshot tooling are Qt-only for now.
+- Settings, list-detail, form and dashboard recipes are wireframes; the web CSS patterns are starting points, not rendered examples. Contributions for other stacks are welcome.
 - Automatic triggering by the host agent is untested. The `description` is kept under 200 characters for claude.ai uploads.
 - Native-platform notes (KDE, GNOME, Windows, macOS) are general orientation, not checked against current guidelines.
 - `palette.py` approximates Google's color generator; confirm release-critical brand colors in Material Theme Builder.
