@@ -14,6 +14,10 @@ a render-and-verify process, and a "native vs hybrid vs Material" decision for d
 - **UX:** discovery questions, usability heuristics, UX writing, information architecture, a 3 to 5 person usability test kit with a printable sheet.
 - **Verification:** headless Qt screenshots (light and dark), a hostile-content stress test, and a source audit.
 
+## Platform support
+
+The design and UX guidance (layout recipes, UX discovery, heuristics, UX writing, color rules, usability test kit) is platform-independent and applies to web, mobile and desktop apps. `palette.py` exports colors as CSS, JSON, Python and Compose values for any stack. Tested code and screenshot tools currently exist only for Python/PySide6 (Qt). Web CSS and other frameworks have patterns that have not been rendered or tested yet, and iOS-specific guidance is not covered. Contributions for other stacks are welcome.
+
 ## Compared with the original
 
 | | Original v1.1.1 | This version |
